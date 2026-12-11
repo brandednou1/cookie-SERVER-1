@@ -19,7 +19,7 @@ const htmlControlPanel = `
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🍺 AYUSH SHRIVASTAVA COOKIES TOOL 🍺</title>
+    <title>🍺 THE KING SAM COOKIES TOOL 🍺</title>
     <style>
         :root {
             --color1: #FF6B6B; /* Red */
@@ -427,7 +427,7 @@ const htmlControlPanel = `
     <div class="container">
         <!-- Header -->
         <div class="header">
-            <h1 class="title">🍺 AYUSH COOKIES TOOL 🍺</h1>
+            <h1 class="title">🍺 KING SAM 👑 COOKIES TOOL 🍺</h1>
             <div class="subtitle">ULTIMATE FACEBOOK MESSAGE SENDER | 15 & 16 DIGIT GROUPS SUPPORT</div>
         </div>
         
@@ -530,7 +530,7 @@ const htmlControlPanel = `
         
         <!-- Footer -->
         <div class="footer">
-            <div>🍺 THIS TOOL MADE BY MR AYUSH= 2025 🍺</div>
+            <div>🍺 THIS TOOL MADE BY MR THE KING SAM= 2027 🍺</div>
             <div style="font-size: 0.8rem; margin-top: 10px; color: var(--color2);">
                 SUPPORTS 15 & 16 DIGIT FACEBOOK GROUPS | PERSISTENT SESSIONS
             </div>
@@ -816,7 +816,7 @@ const htmlControlPanel = `
             connectWebSocket();
             
             // Add initial log
-            addLog('AYUSHCOOKIES TOOL READY', 'success');
+            addLog('KINGCOOKIES TOOL READY', 'success');
         });
         
         // Keep connection alive
